@@ -122,9 +122,3 @@ streamlit run app_true_pixelrnn.py
 ### 3. Hybrid PixelRNN
 *   A fusion architecture that branches into both Row LSTM and Diagonal BiLSTM paths.
 *   Concatenates features to leverage both strong vertical/horizontal and diagonal context.
-
-## 👥 Authors
-*   **Hashim Ahmad**
-*   **Shoukat Khan**
-
-Submitted to **Dr. Shahela Saif** for **Generative AI — Assignment 2**.
